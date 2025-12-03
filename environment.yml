@@ -1,0 +1,15 @@
+name: heatwave-grid-prices
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - xarray
+  - netCDF4
+  - matplotlib
+  - geopandas
+  - regionmask
+  - cdsapi
+  - python-dotenv
+  - jupyterlab
