@@ -31,7 +31,7 @@ jupyter lab
 
 Put the OPSD files in `data/raw/`: `time_series_60min_singleindex.csv` from the time series package and `weather_data.csv` from the weather package (2020-09-16). Processed parquet files are already included under `notebooks/data/processed/`.
 
-The notebooks still contain a hard-coded local path (`sys.path.append(...)`). Change it to your checkout, or run from the repo root.
+Start Jupyter so the notebooks run from `notebooks/`; they add the repo root to the import path with `sys.path.append("..")`.
 
 ## Data
 
